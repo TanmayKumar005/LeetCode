@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/TanmayKumar005/LeetCode/tree/master/0036-valid-sudoku) |
 | [0217-contains-duplicate](https://github.com/TanmayKumar005/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/TanmayKumar005/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0904-fruit-into-baskets](https://github.com/TanmayKumar005/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/TanmayKumar005/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/TanmayKumar005/LeetCode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/TanmayKumar005/LeetCode/tree/master/0036-valid-sudoku) |
 | [0217-contains-duplicate](https://github.com/TanmayKumar005/LeetCode/tree/master/0217-contains-duplicate) |
+| [0904-fruit-into-baskets](https://github.com/TanmayKumar005/LeetCode/tree/master/0904-fruit-into-baskets) |
 ## Sorting
 |  |
 | ------- |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/TanmayKumar005/LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TanmayKumar005/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/TanmayKumar005/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+## Sliding Window
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/TanmayKumar005/LeetCode/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
